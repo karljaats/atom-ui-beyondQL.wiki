@@ -1,0 +1,48 @@
+== Beyond Documentation for the IDE subproject ==
+Welcome to the quantum programming language "Beyond". Some of the information in this wiki might be not relevant for the IDE and are here just for context.
+(Parts of the information on this page might be wrong or outdated but in a general sense it should hold true)
+
+== Subpages ==
+See:
+*[[Syntax Definition]]
+*[[Syntax Overview]]
+*[[Types]]
+*[[Important Snippets]]
+
+== Compiler ==
+The compiler in still in the process of development.
+
+==Beyond punch lines==
+; Java-style syntax
+:: (including basic object oriented features)
+; "Quantum higher-level" language
+:: ...by which we mean that it has features which make daily quantum programming more convenient: Automatic uncompute, handling of ancillary objects, (planned, will be implemented later:) automatic testing of proper uncomputation of ancillas.
+; Abstract data types for classical data IO
+:: As long as there is no actual QRAM, input data is coded into the quantum circuit; we call the pseudoQRAM.
+:: '''Real-time near-term quantum computing''': Data is added to the compiled Beyond program in a heartbeat
+; (planned, will be implemented later:) Automated testing
+:: "'''Quantum code contracts'''" (inspired by [https://dlang.org/spec/contracts.html D]): specify conditions on quantum data which are checked in the test phase:
+::: Easy syntax for quantum conditions on a per-block basis
+::: Conditions are checked in test phase
+
+=== Ketita Beyond compiler ===
+; Use it today (planned)
+:: Yes, it compiles onto IBM's and Rigetti's machines (as soon as it is ready)
+:: Check out our collection of [[Full Beyond Programs]] (doesn't exist yet), each one of which can be run on existing quantum computers
+
+; GNU license
+We think that there should be a quantum gcc (GNU compiler collection): Cutting edge compiler, free to use, free to improve, not free to steal.
+:: AGPL (Affero General Public License) version 3:
+::* Software which is derived from (all or parts of) the ''source code'' of the Ketita Beyond compiler cannot be proprietary. The same holds for offering a "cloud version" of the Ketita Beyond compiler.
+::* Moreover, contributors can protect their intellectual property through patents:
+::::License your patent to companies for money,
+::::License it for free for use within products derived from the Ketita Beyond compiler source code.
+::* Use Ketita Beyond compiler compile proprietary Beyond code into proprietary application software
+
+== Language foundations ==
+* Quantum objects are never primitive
+* "Storage specifiers/modifiers" for classical data: <code>constexpr</code> (compile-time constants), <code>fridge</code> (measurement results and parameters for quantum circuits) <code>final</code> (determined at the time of object construction)
+** Combinations: <code>final fridge</code> makes sense. Sometimes, the values of <code>final fridge</code> objects can be determined before the quantum circuit is assembled, reducing the complexity of in-fridge operations
+* Quantum data types: prefix <code>Qu</code>, e.g., <code>QuInt</code>, <code>QuBoolean</code>, <code>QuFixed</code>
+
+
