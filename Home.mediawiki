@@ -1,0 +1,4 @@
+
+== Beyond Quantum Language IDE ==
+
+This is the wiki for the Beyond Quantum Language IDE, see [[Beyond in General|here]] the sub wiki describing the syntax.
