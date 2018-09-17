@@ -1,0 +1,121 @@
+== Introduction ==
+
+Mainly the idea is, that it will be a quantum programming language with similarities to Java.
+
+== Types ==
+
+See on overview over types in the Beyond Syntax [[Types|here]]
+
+== Header ==
+
+The Beyond File has to have a mandatory header containing the name of the main class. In the first version only one main class is allowed and the main class is only allowed to have one method, but in later versions these restriction might be relaxed. (TODO: Update, this is not true anymore)
+
+== Primitive Types ==
+
+Beyond doesn't have the primitive types char, byte or short but instead has uint, which represents an unsigned integer.
+
+The primitive types of Beyond are: int, long, boolean, float, double, uint
+
+== Classes ==
+
+Unstructured list of descriptions of planned object oriented features in Beyond (Some of these restrictions might be relaxed in later versions of Beyond):
+*Each class has maximum one constructor (We want to allow default arguments or explicit field initialization as well!)
+*A class has fields and only non-abstract methods, an interface cannot have fields
+*There are no abstract classes
+*Every field are final they can have a default value and they can only be assigned to in the constructor
+*Each class can extend one class and arbitrary many interfaces (like in Java)
+*Each interface can extend arbitrary many interfaces but no classes (like in Java)
+*Constructors contain no code just assignments to fields
+*Fields have all essentially classical (=non-quantum) types - quantum fields are in fact just of type "reference to quantum registers"
+*Beyond supports "code_below" syntax for methods - Instead of an actual method body the user can simply write "code_below;" and implement the method outside the class definition.
+*(Not relevant for the IDE:) Fully garbage collection after each method call - Each time something happens, that could change the "garbage status" of an object, the whole graph of objects is scanned for garbage
+*The types "Unitary" and "Procedure" for field declaration have type arguments
+*Fields can have the modifier "borrowed"
+*There are no exceptions
+*There are generics only for some built-in classes and some of them are not type-arguments (= classes) but numerical arguments (= non-negative integers)
+
+A possible example would be (filling in some reasonable code for <nowiki>"..."</nowiki>):
+<source lang="java">
+class ABC {
+    quint<8> x;
+    quint<16> y;
+    int n = 64;
+    
+    ABC(quint<8> x, quint<16> y) {
+        this.x = x;
+        this.y = y;
+    }
+    
+    unitary void transact() code_below;
+}
+
+delayed_code
+ABC.transact() {
+    ...
+}
+</source>
+
+== Quantum Methods ==
+
+There are 3 types of quantum methods:
+*'''Procedures''', declaration starts with <code>procedure</code> (optional), are arbitrary quantum operations
+*'''Unitaries''', declaration starts with <code>unitary</code>, are not allowed to contain measurements or calls to procedures
+
+== Promised Unitaries ==
+
+=== Motivation ===
+Sometimes in quantum algorithms it is necessary to use quantum subroutines, that are known to be unitary, although it contains measurements and is thereby not a priori unitary, however it can happen that the defined operation as a whole turns out to be unitary and the user knows it and wants to make use of this fact. So it is desirable for the compiler to allow for the user to code a quantum subroutine containing measurement and claiming that it is unitary.
+
+=== Usage ===
+Basically a promised unitary is like a procedure, that is casted into a unitary, so procedures can be called inside a promised unitary, but the promised unitary can be called like a unitary, so the promised unitary can be called inside unitaries.
+
+== Compute-Uncompute-Notation ==
+
+Since often in quantum algorithms many operations once done have to be "uncomputed" (that means the daggered version of it has to be applied later in the code), it is desired to have a mechanism in the Beyond syntax that can "do" such uncomputations "automatically" without creating the necessity for the user to write down the exact same code for uncomputing again just with an additional "dagger" added. The concept for the mechanism is to allow for automatic uncompute in blocks.  Operations prefixed with "automatically uncompute this at the close-brace" resulting in, that when the closing brace "}" is reached the uncomputation is automatically executed. Here it is important that the uncomputations have happen in exactly the opposite order than the computations have happened. Here is how it could look like:
+<source lang="java">
+{
+    QuBit a,b;
+ :::A(x,a); // `x` is in enclosing scope
+ :::B(a,b);
+    C(b,y); // `y` is in encolosing scope
+}
+</source>
+The <nowiki>":::"</nowiki> means this operation has to be uncomputed. So the above code is equivalent to:
+<source lang="java">
+    QuBit a = new QuBit();
+    QuBit b = new QuBit();
+    A(x,a);
+    B(a,b);
+    C(b,y);
+    dagger B(a,b);
+    dagger A(x,a);
+</source>
+
+The automatic uncompute mechanism cannot easily be fooled. The above code is also equivalent to this:
+<source lang="java">
+{
+    QuBit a = new QuBit();
+    QuBit b = new QuBit();
+    QuBit c;
+ :::A(x,a); // `x` is in enclosing scope
+    c = a;
+ :::B(c,b);
+    a = b;
+    C(a,y); // `y` is in encolosing scope
+    b = c;
+}
+</source>
+
+== Apply Syntax ==
+
+Basically it's some syntactic sugar, namely
+<source lang="java">
+XYZ(qlen, x);
+</source>
+is syntactic sugar for
+<source lang="java">
+XYZ tmp = new XYZ(qlen, x);
+tmp.apply();
+</source>
+Here <code>XYZ</code>, <code>qlen</code> and <code>x</code> are just identifiers and can in practice be any identifiers.
+
