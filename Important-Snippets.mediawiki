@@ -1,0 +1,60 @@
+== Important snippets ==
+
+Supposed the <nowiki>"..."</nowiki> is replaced by some reasonable beyond code, the following are examples of valid Beyond-snippets:
+
+<source lang="java">
+public class Example {
+    public static final constexpr int n = 5;
+    
+    public static unitary do_cheap_things(QuInt<n> x, QuBoolean a) {
+        ...
+    }
+    
+    public static promised_unitary fridge boolean cheap_U(QuInt<n> x) {
+        QuBoolean ancilla = new QuBoolean();
+        do_cheap_things(x,a);
+        return measure(x); 
+    }
+    
+    public static unitary void expensive_U(QuInt<n> x) {
+        ...
+    }
+    
+    public static promised_unitary void U(QuInt<n> x) {
+        if (!cheap_U(x)) expensive_U(x);
+    }
+}
+</source>
+
+<source lang="java">
+public class FirstClass {
+   QuInt<8> a;
+   final int b;
+   fridge int c;
+   final fridge int d;
+   
+   ...
+};
+
+public class SecondClass {
+   constexpr int n;
+   FirstClass[n] fc;
+   
+   ...
+};
+</source>
+
+<source lang="java">
+public class Example {
+    
+    ...
+    
+    public unitary void example(QuBit x, QuBit y) {
+        QuBit a,b;
+     :::A(x,a);
+     :::B(a,b);
+        C(b,y);
+    }
+}
+</source>
+
