@@ -1,0 +1,60 @@
+The following is B.S. -- It's just to explain what this page is about: Types in the Beyond syntax.
+
+== Distinction between constexpr, fridge and quantum ==
+
+<code>constexpr</code> and <code>fridge</code> are modifiers for primitive data types. Primitive data types are always classical (= non-quantum). Class data types are always assumed to be quantum, although objects might contain classical data as well. The constexpr-data is all dealt with at compiletime but the fridge-data is dealt with on the quantum computer.
+
+== Quantum (in superposition) ==
+
+=== Low level ===
+* <code>QuReg<n></code>
+* <code>QuBit</code>, alias for <code>QuReg<1></code>
+
+=== Higher level elementary ===
+* <code>QuFixed<n,m></code>
+* <code>QuInt<n></code> alias for <code>QuFixed<n,0></code>
+* <code>QuFract<m></code> alias for <code>QuFixed<0,m></code>
+
+== Fridge (classical) ==
+Intuitively, the reserved word <code>fridge</code> indicates that an object is classical and stored in the fridge. Strictly speaking, the requirement of a variable of fridge-type is that
+* it is classical
+* it can depend on measurement outcomes
+* its value can influence quantum operations.
+
+There is no requirement as to where the variable is stored physically.
+
+Fridge variables can be <code>final</code>. (In which case a good compiler will try to optimize them out.)
+
+* <code>fridge bit</code>
+* <code>fridge fixed<m,n></code>
+* <code>fridge int<n></code> alias for <code>fridge fixed<m,0></code>
+
+* <code>final fridge bit</code>
+* <code>final fridge fixed<m,n></code>
+* <code>final fridge int<n></code> alias for <code>fridge fixed<m,0></code>
+
+
+=== Immutable fridge data ===
+If "in the fridge" but also immutable, i.e., known before it goes into the fridge, then it may be possible that the runtime system can optimize it out by hard-wiring it into the quantum circuit before the circuit is run.
+
+The syntax for immutable fridge data is straightforward, e.g.,
+<source lang="java">
+final fridge double x;
+final fridge float x;
+const int n;
+final fridge double my_angels[n];
+</source>
+
+== Constants (compile time) ==
+* <code>constexpr boolean</code>
+* <code>constexpr int</code>
+* references
+* ...
+
+== Composite types ==
+* Elementary array <source lang="C">type_t[n] x;</source>
+* <code>class</code>
+
+The above compositions work for superposition, compile time, fridge, and angel.  In classes, the four kinds can be mixed.
+
+
