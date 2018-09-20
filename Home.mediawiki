@@ -2,3 +2,13 @@
 == Beyond Quantum Language IDE ==
 
 This is the wiki for the Beyond Quantum Language IDE, see [[Beyond in General|here]] the sub wiki describing the syntax.
+
+[[Client Meeting Notes|Client Meeting Notes]]
+
+[[1st Iteration|1st teration]]
+
+[[2nd Iteration|2nd Iteration]]
+
+[[3rd Iteration|3rd Iteration]]
+
+[[4th Iteration|4th Iteration]]
