@@ -88,3 +88,22 @@ Probably three types of quantum variables.
 Meeting every time at 6 on thursday.
 
 They will write specifications, a sent them to us on monday 17th of september in the afternoon.
+
+
+## Third meeting (20.09.2018)
+
+Participants: Klaarika, Marilin, Karl, Maxandre, Vincent    
+Topics: get more details about requirements, discuss language server
+
+BIF.02.03 doesn't matter which way it is automated   
+":::" is in front of unitary statements, so it will stick out   
+For identing blocks tab is okay   
+The file will be saved exactly as the users saves it, no changes   
+Reserved words -> private, public, boolean etc (keywords)   
+BIF.02.07 "current scope" means that it will only show the fields and methods that user can use in that place and not the ones that are out of reach (in some private class to which we dont have access to or sth like that)    
+The coloring and highligting colours will be chosen by us (Should be different for 'fridge' etc)   
+Package node - should show as a tree different nodes etc or as file tree   
+BIF.05.03 User is somehow (we should decide how) able to read more about documentation    
+BIF.05.06 Give a list of all occurances in subclasses etc (So user could be able to know where he has to delete/change sth)   
+Syntax errors - we should google a bit about it, f.e missing ";" or missing "(" etc   
+Most common operating systems (Search what versions does atom support)
