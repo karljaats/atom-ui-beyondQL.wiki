@@ -4,6 +4,9 @@ The system will be a package for Atom IDE with the purpose of adding language su
 
 
 [[Functional Requirements|Functional Requirements]]
+
 [[Non-Functional Requirements|Non-Functional Requirements]]
+
 [[Use Cases|Use Cases]]
+
 [[Project Plan|Project Plan]]
