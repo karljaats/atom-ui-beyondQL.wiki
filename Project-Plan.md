@@ -23,13 +23,13 @@ Unit tests will be written and we will also do black-box testing and if needed t
 Verification will be done by the tester.   
 Validation will be done by the client.     
 
-**When do you consider something ready to be published to the customer for review?**
+**When do you consider something ready to be published to the customer for review?**   
 Task will be ready to be published to the customer for review when the task is done. 
 
-**How do you gather feedback from the customer and/or end users?**
+**How do you gather feedback from the customer and/or end users?**    
 We will get feedback from the client (at the moment client is also our end user) on the weekly meetings or if they found something urgent during the week then we will get feedback via email. 
 
-**What is the definition of DONE on a task?**
+**What is the definition of DONE on a task?**    
 When the assigned developer has finished the task, then the task will be resigned for the tester and if the tester founds no bugs or issues, then the task is done.
 
 ### Scope
