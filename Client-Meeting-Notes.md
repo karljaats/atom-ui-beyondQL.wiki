@@ -24,20 +24,28 @@ Recording: https://drive.google.com/file/d/1CSBrJ2YlGLUjREmNylyDzM8_fYg2SiQS/vie
 
 Yes, it should be a package for atom.
 It’s a new programming language for quantum computer and this is why the IDE is needed. It’s very similar to Java, but there are some differences. People need IDE to use this language. Can’t learn it without them, because this is a new language that they invented. They want to send us some code examples and document describing the syntax. In what kind of format should that be? Syntax is probably read by some other computer program? We will have to give them a deadline!!!
+
 Typical users will mostly be geeks at universitys who study/research quantum computing.
+
 The programming language for the package will be decided by us.
-Features that are needed: usual things that people expect from the IDE. We should ask this one again from Vincent! Really important: same piece of code can behave slightly different depending on there it is located (what the contaxt is). Unitary and non-unitary - different colouring to these code snippets.  Syntax highligting - highlight the keywords etc. Code navigation - some kind of method that if there is a method that is called in another class (in the same project) then you can jump there. How do they want it to happen? Document formating - idententation, new lines etc Diagnositics - don’t know Should ask again about it Any other related to quantum - some built-in classes.
+
+Features that are needed: usual things that people expect from the IDE. We should ask this one again from Vincent! Really important: same piece of code can behave slightly different depending on there it is located (what the contaxt is). 
+
+Unitary and non-unitary - different colouring to these code snippets.  Syntax highligting - highlight the keywords etc. 
+
+Code navigation - some kind of method that if there is a method that is called in another class (in the same project) then you can jump there. How do they want it to happen? Document formating - idententation, new lines etc Diagnositics - don’t know Should ask again about it Any other related to quantum - some built-in classes.
+
 It’s going to have some licence, but at first it should not be public and they are going to share github repository with us Should ask when; Before we start to coding we have to sign some copyright papers! GPL licence and then we own copyright 
 
-What we have to do now
-Get to know how atom works.
-Research about atom Java plugins: how are they made, in which language are they made, what licence they have, can we reuse some other plugin’s code (will it help us and is it legal)
-Ask for documentation of this language
-Ask again about licence and copyright etc and we should tell them when we will start coding (Freesoftware foundation)
-Vincent is responsible for the project, if he doesnt give us code examples then we should ask for them
-GPL licence
-Give actual coding start date to the client
-Ask and think about functional and non-functional requirements
+**What we have to do now**
+* Get to know how atom works.
+* Research about atom Java plugins: how are they made, in which language are they made, what licence they have, can we reuse some other plugin’s code (will it help us and is it legal)
+* Ask for documentation of this language
+* Ask again about licence and copyright etc and we should tell them when we will start coding (Freesoftware foundation)
+* Vincent is responsible for the project, if he doesnt give us code examples then we should ask for them
+* GPL licence
+* Give actual coding start date to the client
+* Ask and think about functional and non-functional requirements
 
 ## Second meeting (13.09.2018)
 
