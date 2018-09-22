@@ -3,7 +3,7 @@
 
 This is the wiki for the Beyond Quantum Language IDE, see [[Beyond in General|here]] the sub wiki describing the syntax.
 
-Language server repo is [[https://github.com/dot-p-ketita/beyond-language-server|here]]
+Language server repo is here: https://github.com/dot-p-ketita/beyond-language-server
 
 [[Client Meeting Notes|Client Meeting Notes]]
 
