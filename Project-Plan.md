@@ -2,8 +2,8 @@
 
 At first iteration all team members had the analyst’s responsibilities. During the next iteration all team members have the responsibility to manage our wiki, write code, attend client meetings and help with testing or anything else if needed.
 
-Developers - Karl, Maxandre, Klaarika, Marilin
-Testers - Klaarika, Marilin, (Karl, Maxandre if help is needed)
+Developers - Karl, Maxandre, Klaarika, Marilin  
+Testers - Klaarika, Marilin, (Karl, Maxandre if help is needed)  
 Communication with client via email - Marilin
 
 ### Communication means:
