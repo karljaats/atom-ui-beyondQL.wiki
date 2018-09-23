@@ -33,5 +33,12 @@ We will get feedback from the client (at the moment client is also our end user)
 When the assigned developer has finished the task, then the task will be resigned for the tester and if the tester founds no bugs or issues, then the task is done.
 
 ### Scope
-**Iteration 2 tasks:**
+**Iteration 2 tasks:**    
 [#6](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/6) 15h
+[#5](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/5) 10h
+[#7](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/7) 5h
+[#8](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/8) 5h
+[#9](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/9) 1h
+[#10](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/10) 1h
+[#11](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/11) 2h
+
