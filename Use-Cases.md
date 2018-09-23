@@ -15,3 +15,17 @@ User
 
 **Alternative scenario**  
 * User does nothing and the problem remains  
+
+## UC-2 
+**Description**  
+The “tab” button should increase the indentation level by 4 spaces.
+
+**Preconditions**  
+* User has a .beyond file open.
+
+**Primary actor**  
+User
+
+**Main scenario**  
+1. User presses the "tab" button
+2. The indentation is increased by 4 spaces and not by the tab character  
