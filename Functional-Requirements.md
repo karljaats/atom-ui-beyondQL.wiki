@@ -12,3 +12,5 @@ P5 - low priority
 1. As a user I want to CRUD normal text files which extension is “beyond” so I could create and delete Beyond files and write code in Beyond. (P1)
 1. As a user I want the files with “beyond” extension have identical content in IDE and other text editors so I could write code in other text editors also. (P1)
 1. As a user I want software to provide me an auto-completion functionality so I could find the classes, methods and variables easily and conveniently. (P3)
+     1. 
+
