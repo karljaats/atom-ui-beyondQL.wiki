@@ -28,4 +28,4 @@ User
 
 **Main scenario**  
 1. User presses the "tab" button
-2. The indentation is increased by 4 spaces and not by the tab character  
+2. The indentation is increased by 4 spaces  
