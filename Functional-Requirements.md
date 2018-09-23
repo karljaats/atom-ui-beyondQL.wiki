@@ -10,7 +10,7 @@ P5 - low priority
     * JSON will follow the Language Server Protocol Specifications: https://microsoft.github.io/language-server-protocol/specification
 
 ## IDE Related requirements
-1. As a user I want the software to generate and error-message if the folder-structure doesn’t match the package structure so I would get a notification if something is wrong and will cause a trouble. (P1)
+1. As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure so I would get a notification if something is wrong and will cause a trouble. (P1)
 1. As a user I want to CRUD normal text files which extension is “beyond” so I could create and delete Beyond files and write code in Beyond. (P1)
 1. As a user I want the files with “beyond” extension have identical content in IDE and other text editors so I could write code in other text editors also. (P1)
 1. As a user I would like to have the software support the Beyond-package structure so I could navigate and manage the package-tree. (P1)    
