@@ -34,11 +34,11 @@ When the assigned developer has finished the task, then the task will be resigne
 
 ### Scope
 **Iteration 2 tasks:**    
-[#6](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/6) 15h
-[#5](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/5) 10h
-[#7](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/7) 5h
-[#8](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/8) 5h
-[#9](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/9) 1h
-[#10](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/10) 1h
-[#11](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/11) 2h
+[#6](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/6) 15h    
+[#5](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/5) 10h    
+[#7](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/7) 5h    
+[#8](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/8) 5h    
+[#9](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/9) 1h   
+[#10](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/10) 1h    
+[#11](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/11) 2h    
 
