@@ -5,8 +5,8 @@
 1. The software installation after Atom is installed will simply mean finding the package in the package manager and clicking install.
 1. Code should have 0 javascript errors according to javascript validator: https://codebeautify.org/jsvalidate
 1. The Atom plugin for the quantum programming language Beyond will have MIT licence and it will be based on Atom Java package https://github.com/atom/ide-java.
-1. Language analysis and processing will be done through a Language processing server hosted on the user’s computer, in a separate process.
 1. Communication between atom and the language processing server will be done with the “Language Server Protocol” (LSP) using json-rpc trough a Socket, Specifications for LSP : https://microsoft.github.io/language-server-protocol/specification Specifications for JSON-RPC: https://www.jsonrpc.org/specification
 1. The Beyond Language Server will be hosted on a separate repository under the Eclipse Public License 2.0 and written in java and it will be based on The Eclipse JDT Language Server https://github.com/eclipse/eclipse.jdt.ls. 
+1. Language analysis and processing will be done through a Language processing server hosted on the user’s computer, in a separate process.   
 1. The project will follow java coding standards according to the Google Java Style Guide: https://google.github.io/styleguide/javaguide.html
 
