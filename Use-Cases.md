@@ -4,8 +4,10 @@ The software should generate and error-message if the folder-structure doesn’t
 **Preconditions**  
 * User has a .beyond file open.
 * The package declaration at the top of the file does not correspond to the folder structure where the file is located  
+
 **Primary actor**  
 User  
+
 **Main scenario**  
 1. The package declaration is underlined in red and an exclamation mark is shown next to the line number
 2. User hovers over the underlined text or the exclamation mark and is shown an error-message detailing the problem
