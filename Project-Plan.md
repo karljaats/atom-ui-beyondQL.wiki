@@ -33,4 +33,5 @@ We will get feedback from the client (at the moment client is also our end user)
 When the assigned developer has finished the task, then the task will be resigned for the tester and if the tester founds no bugs or issues, then the task is done.
 
 ### Scope
-Will be here
+**Iteration 2 tasks:**
+#6 15h
