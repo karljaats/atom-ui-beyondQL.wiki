@@ -37,6 +37,7 @@ P5 - low priority
     * reserved words of the Beyond-language 
     * built-in classes and methods of the Beyond-language 
     * classes and methods the user has already defined 
+1. As a user I want software to detect mismatches of constexpr-data with fridge-data the same way as type mismatches so I could quickly find mistakes and understand what type of mistake I have to made. (P3)
 1. As a user I want the software to support the guideline that code files are named the same as the class name because its mandatory in the beyong language. (P4)
 1. As a user I want the class name be automatically the same as the file name so I can’t make a mistake against Beyond lanaguage rules. (P4)
 1. As a user I want to be able to see list of all the classes where the method is used or implemented by right clicking on the method and selecting find all so if I need to make changes in method then I can easily find all the places where the changes have to be made. (P4)
@@ -57,7 +58,6 @@ P5 - low priority
     * missing (
     * missing '
 1. As a user I want software to check type errors so I could quickly find mistakes. List of type errors: null pointer, runtime error (P5)
-1. As a user I want software to detect mismatches of constexpr-data with fridge-data the same way as type mismatches so I could quickly find mistakes and understand what type of mistake I have to made. (P3)
 1. As a user I want to have fields related to quantum language all be in different colors so I could have an clear overview of code. (P5) Colours:    
     * Quantum fields have to be grey
     * Fridge fields have to be beige
