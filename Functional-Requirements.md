@@ -22,7 +22,32 @@ P5 - low priority
     * Inline or extract methods 
     * Encapsulate fields (that is create getters and setters) 
     * Moving methods from one class to another 
-1. 
+1. As a user I would like to have the software support the Beyond-package structure so I could navigate and manage the package-tree. (P1)    
+    * Visualization of the package-tree has to present for quicker navigation.
+    * Automatical creation and deletion of folders when packages are managed for saving time and not managing them manually.
+    * Adding the first line “package *;” , where “*” is replaced with the package name, automatically to each file for preventing confusion between files. 
+1. As a user I want to be able to jump to the implementation of class, method or field by pressing CTRL + clicking on it at the same time so I could learn more about its designated behavior quickly. (P3)
+1. As a user I want to be able to see documentation for a built-in class or method by clicking on it so I could understand the code better and learn about the language faster. (P5)
+1. As a user I want to manage and create bookmarks and todos so I could save and plan my work process. (P5)
+1. As a user I want to configure hot-keys/key-combinations so I could write code quicker and personalize the IDE according to my needs. (P5)
+1. As a user I want to be able to see list of all the classes where the method is used or implemented by right clicking on the method and selecting find all so if I need to make changes in method then I can easily find all the places where the changes have to be made. (P4)
+1. As a user I want software to catch and inform me about obvious syntax errors so I my code I could quickly find mistakes. (P3) Obivious syntax errors are:      
+    * missing "
+    * missing ;
+    * missing {
+    * missing [
+    * missing (
+    * missing '
+1. As a user I want software to check type errors so I could quickly find mistakes. List of type errors: null pointer, runtime error (P5)
+1. As a user I want software to detect mismatches of constexpr-data with fridge-data the same way as type mismatches so I could quickly find mistakes and understand what type of mistake I have to made. (P3)
+1. As a user i want to be able to use advanced functionalities provided by the language server in a transparent way, witch means :     
+    * The language processing server must be able to extract data from JSON files sent by the IDE.
+    * Must be able to receive and send procedure calls using JSON locally trough a socket.
+    * Must send an answer back to each request sent by the code editor.
+    * The JSON answer will contains discrepancies relative to the beyond language specifications to be read by the IDE.
+    * JSON will follow the Language Server Protocol Specifications: https://microsoft.github.io/language-server-protocol/specification
+
+
 
 
 
