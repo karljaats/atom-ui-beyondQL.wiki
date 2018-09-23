@@ -12,5 +12,6 @@ User
 1. The package declaration is underlined in red and an exclamation mark is shown next to the line number
 2. User hovers over the underlined text or the exclamation mark and is shown an error-message detailing the problem
 3. User changes either the package declaration or the folder structure so they match  
+
 **Alternative scenario**  
 * User does nothing and the problem remains  
