@@ -34,4 +34,4 @@ When the assigned developer has finished the task, then the task will be resigne
 
 ### Scope
 **Iteration 2 tasks:**
-[[#6|#6]] 15h
+[#6](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/6) 15h
