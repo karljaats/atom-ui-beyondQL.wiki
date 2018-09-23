@@ -34,7 +34,7 @@ P5 - low priority
 1. As a user I would like to have the software support the Beyond-package structure so I could navigate and manage the package-tree. (P1)    
     * Visualization of the package-tree has to present for quicker navigation.
     * Automatical creation and deletion of folders when packages are managed for saving time and not managing them manually.
-    * Adding the first line “package *;” , where “*” is replaced with the package name, automatically to each file for preventing confusion between files. 
+    * Adding the first line > “package *;” , > where “*” is replaced with the package name, automatically to each file for preventing confusion between files. 
 1. As a user I want to be able to jump to the implementation of class, method or field by pressing CTRL + clicking on it at the same time so I could learn more about its designated behavior quickly. (P3)
 1. As a user I want to be able to see documentation for a built-in class or method by clicking on it so I could understand the code better and learn about the language faster. (P5)
 1. As a user I want to manage and create bookmarks and todos so I could save and plan my work process. (P5)
