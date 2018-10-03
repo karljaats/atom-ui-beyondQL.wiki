@@ -4,11 +4,11 @@ P5 - low priority
 Link to [[Use Cases|Use Cases]]
 
 ## Language server related requirements
-1. As a user i want to be able to use advanced functionalities provided by the language server in a transparent way.
+**REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way.
 
 ## IDE Related requirements
-1. As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure. (P1)
-1. As a user I want to CRUD normal text files which extension is “beyond”. (P1)
+**REQ2** As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure. (P1)
+**REQ3**  As a user I want to CRUD normal text files which extension is “beyond”. (P1)
 1. As a user I want the files with “beyond” extension have identical content in IDE and other text editors. (P1)
 1. As a user I would like to have the software support the Beyond-package structure. (P1)    
 1. As a user I would like to have predefined strings in different colors. (P1)  
