@@ -2,12 +2,7 @@ P1 - high prioroty
 P5 - low priority
 
 ## Language server related requirements
-1. As a user i want to be able to use advanced functionalities provided by the language server in a transparent way, witch means :     
-    * The language processing server must be able to extract data from JSON files sent by the IDE.
-    * Must be able to receive and send procedure calls using JSON locally trough a socket.
-    * Must send an answer back to each request sent by the code editor.
-    * The JSON answer will contains discrepancies relative to the beyond language specifications to be read by the IDE.
-    * JSON will follow the Language Server Protocol Specifications: https://microsoft.github.io/language-server-protocol/specification
+1. As a user i want to be able to use advanced functionalities provided by the language server in a transparent way.
 
 ## IDE Related requirements
 1. As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure. (P1)
