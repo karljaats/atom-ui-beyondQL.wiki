@@ -1,6 +1,8 @@
 P1 - high prioroty
 P5 - low priority
 
+Link to [[Use Cases|Use Cases]]
+
 ## Language server related requirements
 1. As a user i want to be able to use advanced functionalities provided by the language server in a transparent way.
 
