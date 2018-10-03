@@ -363,4 +363,4 @@
 * User clicks on “ˇ” button next to the line number
 * The method, if statement, loop etc is collapsed
 * User clicks on “>” button next to the line number
-* The method, if statement, loop etc isn’t visible again)
+* The method, if statement, loop etc isn’t visible again
