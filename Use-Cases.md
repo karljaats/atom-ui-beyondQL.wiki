@@ -5,7 +5,7 @@
 
 **Actor’s goal:** Get an error-message if the folder-structure doesn’t match the package structure    
    
-**Preconditions: **     
+**Preconditions:**     
  * User has a .beyond file open in the IDE.
  * The package declaration at the top of the file does not correspond to the folder structure where the file is located   
      
