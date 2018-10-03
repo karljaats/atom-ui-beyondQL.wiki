@@ -1,4 +1,4 @@
-[[Functional Requirements||Functional Requirements]]
+[[Functional Requirements|Functional Requirements]]
 
 ## UC-1
 **Related requirements:** REQ2    
