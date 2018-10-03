@@ -1,16 +1,20 @@
 ## UC-1
-**Related requirements:** REQ2    
-**Initiating Actor:** User    
-**Actor’s goal:** Get an error-message if the folder-structure doesn’t match the package structure       
+**Related requirements:**    
+ REQ2    
+**Initiating Actor:**    
+User    
+**Actor’s goal:**     
+Get an error-message if the folder-structure doesn’t match the package structure       
 **Preconditions: **     
-* User has a .beyond file open in the IDE.
-* The package declaration at the top of the file does not correspond to the folder structure where the file is located    
-**Postconditions:** A following error-message “ The folder-structure doesn’t match the package structure“ is displayed     
-**Main scenario:**    
-* The package declaration is underlined in red and an exclamation mark is shown next to the line number
-* User hovers over the underlined text or the exclamation mark and is shown an error-message detailing the problem
-* User changes either the package declaration or the folder structure so they match
-* Alternative scenario: User does nothing and the problem remains
+ * User has a .beyond file open in the IDE.
+ * The package declaration at the top of the file does not correspond to the folder structure where the file is located      
+**Postconditions:**    
+A following error-message “ The folder-structure doesn’t match the package structure“ is displayed     
+**Main scenario:**      
+ * The package declaration is underlined in red and an exclamation mark is shown next to the line number
+ * User hovers over the underlined text or the exclamation mark and is shown an error-message detailing the problem
+ * User changes either the package declaration or the folder structure so they match
+ * Alternative scenario: User does nothing and the problem remains
 
 
 UC-2
