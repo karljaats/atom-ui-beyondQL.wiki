@@ -107,3 +107,10 @@ BIF.05.03 User is somehow (we should decide how) able to read more about documen
 BIF.05.06 Give a list of all occurances in subclasses etc (So user could be able to know where he has to delete/change sth)   
 Syntax errors - we should google a bit about it, f.e missing ";" or missing "(" etc   
 Most common operating systems (Search what versions does atom support)
+
+## Fourth meeting (04.10.2018)
+
+Participants: Karl, Vincent 
+
+The client promised to have a look at the use cases, functional and non functional requirements and let us know if there is something wrong with them.
+The current plan(might be changed) for the beyond language is that it will not have a locally installed component unlike java which has the jre and jdk.
