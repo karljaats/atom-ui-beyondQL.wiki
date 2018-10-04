@@ -112,5 +112,5 @@ Most common operating systems (Search what versions does atom support)
 
 Participants: Karl, Vincent 
 
-The client promised to have a look at the use cases, functional and non functional requirements and let us know if there is something wrong with them.
+The client promised to have a look at the use cases, functional and non functional requirements and let us know if there is something wrong with them.  
 The current plan(might be changed) for the beyond language is that it will not have a locally installed component unlike java which has the jre and jdk.
