@@ -4,7 +4,7 @@ P5 - low priority
 Link to [[Use Cases|Use Cases]]
 
 ## Language server related requirements
-* **REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way.
+* **REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way. U
 
 ## IDE Related requirements
 * **REQ2** As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure. (P1)
