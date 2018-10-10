@@ -4,7 +4,7 @@ P5 - low priority
 Link to [[Use Cases|Use Cases]]
 
 ## Language server related requirements
-* **REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way. U
+* **REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way. [UC-5](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-5)
 
 ## IDE Related requirements
 * **REQ2** As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure. (P1) [UC-2](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-1)
