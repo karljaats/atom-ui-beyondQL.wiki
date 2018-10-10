@@ -14,7 +14,7 @@ Link to [[Use Cases|Use Cases]]
 * **REQ6** As a user I would like to have predefined strings in different colors. (P1)  
 * **REQ7** As a user I want the “tab” button to increase the indentation level by 4 spaces. (P2)
 * **REQ8** As a user I want the “tab”+”shift” buttons combination to decrease the indentation level by 4 spaces. (P2)
-* **REQ9** As a user when I insert “:::” at the begging on the line then I want the line to start with “::: “ instead of 4 spaces. (P2) 
+* **REQ9** As a user when I insert “:::” at the begging on the line then I want the line to start with “::: “ instead of 4 spaces. [UC-4](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-4)(P2) 
 * **REQ10** As user I want the software to automatically insert the right number of spaces to match the current identation level. (P2)
 * **REQ11** As a user I want the software to offer a dropdown menu when I type “.”. (P2)
 * **REQ12** As a user I want to the application to have codecollapse feature. (P2)
