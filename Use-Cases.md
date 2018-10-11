@@ -78,7 +78,7 @@
 
 **Initiating Actor:** User
 
-**Actor’s goal:** When insering “:::” at the begging of the line then the line should start with “::: “ instead of 4 spaces. 
+**Actor’s goal:** When insering “:::” at the begging of the line then the line should start with “ :::“ instead of 4 spaces. 
 
 **Preconditions:**
 * User has a .beyond file open in the IDE.
@@ -86,12 +86,12 @@
 * User inserts “:::” at the beggining of the line
 
 **Postconditions:** 
-* Line starts with “::: “.
+* Line starts with “ :::“.
 
 **Main scenario:**
 * User selects line
 * User inserts “:::” at the beggining of the line.
-* Line starts with “::: “ instead of “:::”
+* Line starts with “ :::“ instead of “:::”
 
 **Alternative scenario:**
 * User selects line
