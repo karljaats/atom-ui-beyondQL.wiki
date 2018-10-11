@@ -364,3 +364,224 @@
 * The method, if statement, loop etc is collapsed
 * User clicks on “>” button next to the line number
 * The method, if statement, loop etc isn’t visible again
+
+
+## UC-15
+**Related requirements:** REQ13
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Jump to the class/methods/fields implementation class by clicking on method(etc) + pressing "CTRL"
+
+**Preconditions:**
+* User opens the Beyond file in the IDE
+* In the file there is a method/field/class that is implemented in another file
+
+**Postconditions:**
+* User is redirected to the method/field/class implementation class
+
+**Main scenario:**
+* User clicks with cursor on the mehtod (etc) + presses "CTRL" button at the same time
+* In the new tab the class opens where the method (user clicked on) has been implemented
+
+**Alternative scenario:**
+* User clicks with cursor on the mehtod (etc) + presses "CTRL" button at the same time
+* Nothing happens
+
+
+## UC-16
+**Related requirements:** REQ14
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Typing a beginning of a word will give me suggestions about built-in and already defined methods, classes, variables and reserved words of the Beyond-language. 
+
+**Preconditions:** 
+* User has the .beyond file open in the IDE.
+* User starts typing.
+* Postconditions: Software suggests different possibilities to end the word.
+
+**Main scenario:**
+* User starts typing a beginning of a word.
+* Software suggests a list of multiple ways to end the word. (In the list there are: built-in classes, methods, variables and reserved words)
+* User selects which method, class, variable, reserved word he meant to type. 
+* Word is completed by auto-completion.
+
+**Alternative scenario:**
+* User starts typing a beginning of a word.
+* Software suggests multiple ways to end the word.
+* User doesn’t find desired method, class, variable or reserved word he wanted to type. 
+* User types the whole word by himself. 
+
+
+## UC-17
+**Related requirements:** REQ15
+
+**Initiating Actor:** User
+
+**Actor’s goal:** In case of  mismatching constexpr-data with fridge-data I want software to detect it and display error after running the code.
+
+**Preconditions:**
+* User has .beyond file open in the IDE.
+
+**Postconditions:**
+* Software displays error “Type mismatch: cannot convert from constexpr to fridge”.
+
+**Main scenario:**
+* User writes code that includes constexpr-data and fridge-data.
+* User matches constexpr-data with fridge-data.
+* User runs the code.
+* User gets error “Type mismatch: cannot convert from constexpr to fridge”
+
+**Alternative scenario:**
+* User writes code that includes constexpr-data and fridge-data.
+* User matches constexpr-data with fridge-data.
+* User runs the code.
+* User does not get an error or gets an error what doesn’t describe where and what is wrong
+
+
+## UC-18
+**Related requirements:** REQ16
+
+**Inititating Actor:** User
+
+**Actor’s goal:** Creating new file will automatically name the class in this file the same name as the file. 
+
+**Preconditions:**
+* User creates new Beyond file in the IDE.
+
+**Postconditions:** 
+* File has automatically created class that has the same name as file. 
+
+**Main scenario:**
+* User names the code file.
+* Class with same name is created.
+* User starts to write code.
+
+**Alternative scenario:**
+* User names the code file.
+* Class with same name is not created.
+
+
+## UC-19
+**Related requirements:** REQ17
+
+**Inititating Actor:** User
+
+**Actor’s goal:** In case of mismatch between the file name and class name user will get an error message
+
+**Preconditions:**
+* User opens Beyond file in the IDE.
+
+**Postconditions:** 
+* User gets an error message: “File and class name have to be the same”
+
+**Main scenario:**
+* User changes the class/file name
+* User gets an error message “File and class name have to be the same”
+
+**Alternative scenario:**
+* User changes the class/file name
+* User doesn’t get an error
+* User runs the code 
+* The code will not run and the user does not get any message why
+
+
+## UC-20
+**Related requirements:** REQ18
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Right-clicking on the method and selecting find all will give a list of all the classes where the method is used or implemented and user can jump to these classes and methods. 
+
+**Preconditions:**
+* User has a many Beyond files with code
+* User has one method in multiple classes.
+
+**Postconditions:**
+* User is given a list of all the classes where the method is used or implemented and user select one and is then redirected to the selected one.
+
+**Main scenario:**
+* User right-clicks on the method in one class.
+* User selects from drop down menu “find all”.
+* User sees a list of all the classes where the method is used or implemented. 
+* User selects which class he wants to jump to. 
+
+**Alternative scenario:**
+* User right-clicks on the method in one class.
+* User selects from drop down menu “find all”.
+* User cant see a list of classes where the method is used or user cant jump to the classes and methods
+
+
+## UC-21
+**Related requirements:** REQ19
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Creating new file will automatically fill the file with a class definition and and empty constructor. 
+
+**Preconditions:** 
+* User creates new .beyond file in the IDE.
+
+**Postconditions:** 
+* Class definition and an empty constructor is automatically added by the IDE.
+
+**Main scenario:** 
+* The IDE adds a class definition and an empty constructor to the file.
+* User can start writing code.
+
+**Alternative scenario:** 
+* The IDE does nothing
+* User has to write the class  definition and constructor by himself
+
+
+## UC-22
+**Related requirements:** REQ20
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Refactor code quickly
+
+**Preconditions:**
+* User opens a Beyond file in the IDE
+* The file has some Beyond code in it
+
+**Postconditions:**
+* Code is refactored quickly and nothing is missed
+
+**Main scenario:**
+* User click refactor button
+* User types old variable (or method etc) name
+* User types what it has to be replaced by
+* Old variable (etc) name is replaced by new one at all of the places
+
+**Alternative scenario:**
+* User click refactor button
+* User types old variable (or method etc) name
+* User types what it has to be replaced by
+* Old variable (etc) name is replaced by new one at only some of the places
+
+
+## UC-23
+**Related requirements:** REQ21
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Clicking on a built-in class/method will show me its documentation.
+
+**Preconditions:**
+* User has .beyond file open in the IDE.
+* File has atleast one built-in class/method.
+
+**Postconditions:**
+* Documentation of desired built-in class or method will be shown.
+
+**Main scenario:**
+* User decides of which built-in class or method documentation he wants to see.
+* User clicks on selected built-in class or method.
+* Documentation of selected built-in class or method is shown. 
+
+**Alternative scenario:**
+* User decides of which built-in class or method documentation he wants to see.
+* User clicks on selected built-in class or method.
+* Documentation of selected built-in class or method is not shown or is shown incorrectly. 
