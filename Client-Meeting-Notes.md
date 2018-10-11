@@ -114,3 +114,11 @@ Participants: Karl, Vincent
 
 The client promised to have a look at the use cases, functional and non functional requirements and let us know if there is something wrong with them.  
 The current plan(might be changed) for the beyond language is that it will not have a locally installed component unlike java which has the jre and jdk.
+
+## Fifth meeting (11.10.2018)
+
+Participants: Karl, Vincent 
+
+Talked about the consideration and assignment documents and about signing them.
+Fixed a little problem with use case 4.
+Vincent will ask Dirk about making the repo public.
