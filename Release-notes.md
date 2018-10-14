@@ -11,7 +11,7 @@
 * Continous Integration
 * Adding Beyond language to Atom language list
 
-We couldn't complete these requirements due to problems with package. We couldn't make beyond-ide into Atom package because we don't have rights for repository as our client owns it. Because of that we also couldn't test application functionalities because key to that is to have Atom package. To get rights to repository we had to fill out documents and after sign them, but it took a bit more time than we excpected and due to that we still don't have the documents and rights for repository. 
+We couldn't complete these requirements due to problems with package. We couldn't make beyond-ide into Atom package because we don't have rights for repository as our client owns it. Because of that we also couldn't test application functionalities because key to that is to have Atom package. To get rights to repository we had to fill out documents and after sign them, but it took a bit more time than we excpected and due to that we still don't have the documents or rights for repository. 
 
-
+Because of not having ownership of the repositories we also could not set up CI for them. So we created a substitute atom package repository at https://github.com/karljaats/atom-package-CI-test with some of our code and did the CI for that (https://travis-ci.org/karljaats/atom-package-CI-test). It builds and tests the code successfully but we were unable to get it to deploy it properly.
 
