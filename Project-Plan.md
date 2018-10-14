@@ -32,8 +32,8 @@ We will get feedback from the client (at the moment client is also our end user)
 **What is the definition of DONE on a task?**    
 When the assigned developer has finished the task, then the task will be resigned for the tester and if the tester founds no bugs or issues, then the task is done.
 
-### Scope
-**Iteration 2 tasks:**    
+## Scope
+### Iteration 2 tasks:   
 [#6](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/6) 15h    
 [#5](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/5) 10h    
 [#7](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/7) 5h    
@@ -47,8 +47,40 @@ When the assigned developer has finished the task, then the task will be resigne
 Total 75h       
 
 
-**Iteration 3 tasks:**    
+### Iteration 3 tasks: 
 [#17](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/17) 1h         
-Total 1h   
+[#18](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/18) 5h       
+[#6](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/6) 15h            
+[#14](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/14) 10h         
+[#12](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/12) 15h       
+[#10](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/10) 1h        
+[#9](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/9) 6h         
+[#19](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/19) 10h       
+[#20](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/20) 2h        
+[#21](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/21) 2h
+[#22](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/22) 2h        
+[#23](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/23) 4h        
+[#24](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/24) 15h   
+[#25](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/25) 2h        
+[#28](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/28) 5h     
+[#33](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/33) 15h
+[#34](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/34) 3h
+Total: 113h  
+
+### Iteration 4 tasks: 
+[#26](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/26) 2h
+[#27](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/27) 16h        
+[#29](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/29) 15h        
+[#30](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/30) 5h        
+[#31](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/31) 2h   
+[#32](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/32) 3h        
+[#35](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/35) 15h
+[#36](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/36) 1h        
+[#37](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/37) 20h        
+[#38](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/38) 10h        
+[#39](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/39) 8h        
+[#40](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/40) 2h        
+[#41](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/41) 20h     
+Total: 119
 
 
