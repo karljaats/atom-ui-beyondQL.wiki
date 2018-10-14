@@ -5,3 +5,5 @@
 [[Use Cases|Use Cases]]
 
 [Scope](https://github.com/dojt/atom-ui-beyondQL/wiki/Project-Plan#scope)
+
+[[Release notes|Release notes]]
