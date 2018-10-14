@@ -1,4 +1,4 @@
-# Done this iteration:
+### Done this iteration:
 * Fixed issues from Iteration 1
 * Scope for Iteration 3
 * Scope for Iteration 4
@@ -6,7 +6,7 @@
 * Add needed lines to files to be able to add Beyond language to Atom language list
 * Assign IP-assignments
 
-# Problems: 
+### Problems: 
 * Application functionality
 * Continous Integration
 * Adding Beyond language to Atom language list
