@@ -44,6 +44,11 @@ When the assigned developer has finished the task, then the task will be resigne
 [#12](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/12) 15h   
 [#13](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/13) 1h    
 [#14](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/14) 20h      
-Total 75h   
+Total 75h       
+
+
+**Iteration 3 tasks:**    
+[#17](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/17) 1h         
+Total 1h   
 
 
