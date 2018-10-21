@@ -1,3 +1,12 @@
+## Iteration 2.2
+Features:
+* Added and created a new dependency at https://github.com/karljaats/language-beyond for syntax definition and highlighting. [#42](https://github.com/karljaats/atom-ui-beyondQL/issues/42)
+* Application is now able to codecollapse code between curly brackets. [#36](https://github.com/karljaats/atom-ui-beyondQL/issues/36)
+* Verified that the files are identical in Atom and other text editors. [#23](https://github.com/karljaats/atom-ui-beyondQL/issues/23)
+* Application is able to CRUD .beyond files. [#22](https://github.com/karljaats/atom-ui-beyondQL/issues/22)
+* Application automatically matches current indentation level. [#26](https://github.com/karljaats/atom-ui-beyondQL/issues/26)
+
+
 ## Iteration 2.1
 ### Done this iteration:
 * Fixed issues from Iteration 1
@@ -16,12 +25,5 @@ We couldn't complete these requirements due to problems with package. We couldn'
 
 Because of not having ownership of the repositories we also could not set up CI for them. So we created a substitute atom package repository at https://github.com/karljaats/atom-package-CI-test with some of our code and did the CI for that (https://travis-ci.org/karljaats/atom-package-CI-test). It builds and tests the code successfully but we were unable to get it to deploy it properly.
 
-## Iteration 2.2
-Features:
-* Added and created a new dependency at https://github.com/karljaats/language-beyond for syntax definition and highlighting. [#42](https://github.com/karljaats/atom-ui-beyondQL/issues/42)
-* Application is now able to codecollapse code between curly brackets. [#36](https://github.com/karljaats/atom-ui-beyondQL/issues/36)
-* Verified that the files are identical in Atom and other text editors. [#23](https://github.com/karljaats/atom-ui-beyondQL/issues/23)
-* Application is able to CRUD .beyond files. [#22](https://github.com/karljaats/atom-ui-beyondQL/issues/22)
-* Application automatically matches current indentation level. [#26](https://github.com/karljaats/atom-ui-beyondQL/issues/26)
 
 
