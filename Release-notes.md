@@ -1,3 +1,9 @@
+## Iteration 2.2
+Features:
+* Added and created a new dependency at https://github.com/karljaats/language-beyond for syntax definition and highlighting. See #42
+
+
+## Iteration 2.1
 ### Done this iteration:
 * Fixed issues from Iteration 1
 * Scope for Iteration 3
