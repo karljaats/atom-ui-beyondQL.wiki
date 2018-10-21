@@ -1,6 +1,6 @@
 ## Iteration 2.2
 Features:
-* Added and created a new dependency at https://github.com/karljaats/language-beyond for syntax definition and highlighting. See #42
+* Added and created a new dependency at https://github.com/karljaats/language-beyond for syntax definition and highlighting. See [#42](https://github.com/karljaats/atom-ui-beyondQL/issues/42)
 
 
 ## Iteration 2.1
