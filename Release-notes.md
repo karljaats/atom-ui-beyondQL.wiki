@@ -1,7 +1,10 @@
 ## Iteration 2.2
 Features:
-* Added and created a new dependency at https://github.com/karljaats/language-beyond for syntax definition and highlighting. See [#42](https://github.com/karljaats/atom-ui-beyondQL/issues/42)
-
+* Added and created a new dependency at https://github.com/karljaats/language-beyond for syntax definition and highlighting. [#42](https://github.com/karljaats/atom-ui-beyondQL/issues/42)
+* Application is now able to codecollapse code between curly brackets. [#36](https://github.com/karljaats/atom-ui-beyondQL/issues/36)
+* Verified that the files are identical in Atom and other text editors. [#23](https://github.com/karljaats/atom-ui-beyondQL/issues/23)
+* Application is able to CRUD .beyond files. [#22](https://github.com/karljaats/atom-ui-beyondQL/issues/22)
+* Application automatically matches current indentation level. [#26](https://github.com/karljaats/atom-ui-beyondQL/issues/26)
 
 ## Iteration 2.1
 ### Done this iteration:
