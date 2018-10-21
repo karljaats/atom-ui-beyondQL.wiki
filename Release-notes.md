@@ -5,7 +5,7 @@ Features:
 * Verified that the files are identical in Atom and other text editors. [#23](https://github.com/karljaats/atom-ui-beyondQL/issues/23)
 * Application is able to CRUD .beyond files. [#22](https://github.com/karljaats/atom-ui-beyondQL/issues/22)
 * Application automatically matches current indentation level. [#26](https://github.com/karljaats/atom-ui-beyondQL/issues/26)
-
+* Some syntax highlighting/coloring is happening but that should be ignored as it is incomplete and does not match the requirements.
 
 ## Iteration 2.1
 ### Done this iteration:
