@@ -2,4 +2,4 @@
 
 [Scope](https://github.com/dojt/atom-ui-beyondQL/wiki/Project-Plan#scope)
 
-[[Release notes|Release notes]]
+[[Release notes|https://github.com/dojt/atom-ui-beyondQL/wiki/Release-Notes#iterartion3]]
