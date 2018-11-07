@@ -585,3 +585,49 @@
 * User decides of which built-in class or method documentation he wants to see.
 * User clicks on selected built-in class or method.
 * Documentation of selected built-in class or method is not shown or is shown incorrectly. 
+
+## UC-24
+**Related requirements:** REQ22
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Software catches and informs about syntax errors. 
+
+**Preconditions:**
+* User has .beyond file open in the IDE.
+* In file there are some syntax errors (_syntax error means: missing ", (, ), {, }, [, ] or '_)
+
+**Postconditions:**
+* Syntax errors are are catched and have a red underline
+
+**Main scenario:**
+* Previously made syntax error have red underline
+* User does another syntax error
+* Application automatically detects the mistake and the syntax error has a red underline
+
+**Alternative scenario:**
+* Syntax errors don't have a red underline
+* User does another syntax error
+* Mistakes aren't detected automatically
+
+## UC-25
+**Related requirements:** REQ23
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Software checks type errors 
+
+**Preconditions:**
+* User has .beyond file open in the IDE.
+* In file there are some type errors (nullpointer and runtime errors)
+
+**Postconditions:**
+* Type errors are are visible, they have a red underline and a message what says type error.
+
+**Main scenario:**
+* User does a type error in the .beyond file
+* Application automatically detects the mistake and the type error has a red underline and a message: "Type error!"
+
+**Alternative scenario:**
+* User does a type error in the .beyond file
+* Application doesn't detect that a type error has been made.
