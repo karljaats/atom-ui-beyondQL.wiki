@@ -1,7 +1,7 @@
 ## Iteration 3
-**Features:**
-**Bug fixes:**
-**Bugs:**
+**Features:**    
+**Bug fixes:**   
+**Bugs:**    
 
 ## Iteration 2.2
 Features:
