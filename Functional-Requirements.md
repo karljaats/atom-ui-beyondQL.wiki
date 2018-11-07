@@ -27,11 +27,8 @@ Link to [[Use Cases|Use Cases]]
 * **REQ19** As a user I want the software to automatically create a new file with a class definiton and an empty constructor.(P5) [UC-21](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-21)
 * **REQ20** As a user I want to be able to refactor the Beyond code so I can quickly and easily change existing code. (P5) [UC-22](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-22)
 * **REQ21** As a user I want to be able to see documentation for a built-in class or method by clicking on it. (P5) [UC-23](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-23)
-* **REQ22** As a user I want to manage and create bookmarks and to-dos. (P5) [UC-24](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-24)
-* **REQ23** As a user I want to configure hot-keys/key-combinations. (P5) [UC-25](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-25)
-* **REQ24** As a user I want software to catch and inform me about obvious syntax errors. (P3) [UC-26](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-26)
-* **REQ25** As a user I want software to check type errors. List of type errors: null pointer, runtime error (P5) [UC-27](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-27)
-* **REQ26** As a user I want to have fields related to quantum language all be in different colors. (P5) [UC-28](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-28)
+* **REQ22** As a user I want software to catch and inform me about obvious syntax errors. (P3) [UC-24](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-24)
+* **REQ23** As a user I want software to check type errors. List of type errors: null pointer, runtime error (P5) [UC-25](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-25)
 
 
 
