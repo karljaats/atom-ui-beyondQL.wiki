@@ -119,3 +119,5 @@ tmp.apply();
 </source>
 Here <code>XYZ</code>, <code>qlen</code> and <code>x</code> are just identifiers and can in practice be any identifiers.
 
+== Advanced Syntax Details ==
+see [[Advanced Beyond Syntax Details]]
