@@ -1,0 +1,38 @@
+== Reserved words / Keywords ==
+
+keywords special to Beyond, which don't exist in Java: <code>unitary</code>, <code>fixed</code>, <code>fridge</code>, <code>constexpr</code>, <code>code_below</code>, <code>delayed_code</code>, <code>ctrl</code>, <code>dagger</code>, <code>compile_time_assert</code>, <code>uint</code>, <code>ufixed</code>
+
+keywords, that exist both in Java and in Beyond: <code>boolean</code>, <code>do</code>, <code>double</code>, <code>else</code>, <code>extends</code>, <code>false</code>, <code>final</code>, <code>float</code>, <code>for</code>, <code>if</code>, <code>import</code>, <code>int</code>, <code>new</code>, <code>null</code>, <code>package</code>, <code>private</code>, <code>protected</code>, <code>public</code>, <code>return</code>, <code>super</code>, <code>this</code>, <code>true</code>, <code>void</code>, <code>while</code>
+
+keywords, that exist in Java, but don’t exist in first version of Beyond, but might get included in later version of Beyond, so it is forbidden to call an identifier like that in Beyond: <code>abstract</code>, <code>assert</code>, <code>break</code>, <code>case</code>, <code>catch</code>, <code>continue</code>, <code>default</code>, <code>enum</code>, <code>finally</code>, <code>implements</code>, <code>instanceof</code>, <code>interface</code>, <code>long</code>, <code>native</code>, <code>strictfp</code>, <code>switch</code>, <code>synchronized</code>, <code>throw</code>, <code>throws</code>, <code>try</code>, <code>volatile</code>
+
+keywords, that exist in Java, but do not exist in Beyond, and will most probably also not appear in any later version: <code>byte</code>, <code>char</code>, <code>const</code>, <code>goto</code>, <code>short</code>, <code>transient</code>, <code>var</code>
+
+== Comments ==
+
+Like in Java comment can be written like this: <code>//Comment</code> or like this: <code>/*Comment*/</code>.
+
+== Built-In Classes ==
+
+The built-in classes are all located in a package called <code>beyond.lang</code> (analogous to <code>java.lang</code>) and (also analogously to Java) it is not optimal to import these classes or write "beyond.lang." in front of them, when using them.
+
+This a the list of built-in classes in Beyond apart from wrapper classes: <code>Unitary</code>, <code>Procedure</code>, <code>QuRegister</code>, <code>QuReg</code>, <code>QuBit</code>, <code>Gates</code>, <code>QuBool</code>, <code>QuInt</code>, <code>QuInteger</code>, <code>QuFixed</code>, <code>PyCallback</code>, <code>QRAM</code>, <code>Gates</code>, <code>Math</code>, <code>QuUInt</code>, <code>QuUInteger</code>, <code>QuUFixed</code>
+
+With the following sub-class-relationships:
+
+*<code>QuReg<T> extends QuRegister</code>
+*<code>QuInt<T> extends QuInteger</code>
+*<code>QuFixed<S,T> extends QuInt<S></code>
+*<code>QuUInt<T> extends QuUInteger</code>
+*<code>QuUFixed<S,T> extends QuUInt<S></code>
+*<code>Int<T> extends Integer</code>
+*<code>Fixed<S,T> extends Int<S></code>
+*<code>UInt<T> extends UInteger</code>
+*<code>UFixed<S,T> extends UInt<S></code>
+
+
+== Built-In Wrapper Classses ==
+
+Beyond has the built-in wrapper classes <code>Int<T></code>, <code>Integer</code>, <code>Float</code>, <code>Double</code>, <code>Fixed<S,T></code>, <code>UInt<T>, UFixed<S,T></code>, <code>UInteger</code> where
+
+The Wrapper classes, have the constructors, as one would expect, for example <code>Int<T>(int<T> value);</code> and a method to retrieve the value, for example <code>int<T> intValue();</code>
