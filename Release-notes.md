@@ -8,7 +8,7 @@
 None
 ### Bugs: 
 * Application doesn't recognize some Beyond keywords. [#50](https://github.com/karljaats/atom-ui-beyondQL/issues/50)  
-* The server or at least the package status bar gets stuck on "Starting 100%" [#49](https://github.com/karljaats/atom-ui-beyondQL/issues/49)
+* The server or package status bar gets stuck on "Starting 100%" [#49](https://github.com/karljaats/atom-ui-beyondQL/issues/49)
 
 ## Iteration 2.2
 Features:
