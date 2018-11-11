@@ -122,3 +122,21 @@ Participants: Karl, Vincent
 Talked about the consideration and assignment documents and about signing them.
 Fixed a little problem with use case 4.
 Vincent will ask Dirk about making the repo public.
+
+## Meeting on 18.10.2018
+
+Participants: Karl, Marilin, Klaarika, Vincent, Dirk
+
+Ownership of the repositories was transfered to Karl.
+
+## Meeting on 25.10.2018
+
+Participants: Karl, Marilin, Vincent
+
+Showed the client our progress and the current state of the application.
+
+## Meeting on 08.11.2018
+
+Partisipants: Karl, Vincent
+
+Resolved some questions we had about the syntax of the Beyond language.
