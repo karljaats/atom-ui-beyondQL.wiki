@@ -5,6 +5,7 @@
 * Indentation can now be increased by pressing tab and decreased by pressing shift+tab. [#25](https://github.com/karljaats/atom-ui-beyondQL/issues/25)  
 * Application recognizes keywords that are special to Beyond [#14](https://github.com/karljaats/atom-ui-beyondQL/issues/14)  
 ### Bug fixes:  
+None
 ### Bugs: 
 * Application doesn't recognize some Beyond keywords. [#50](https://github.com/karljaats/atom-ui-beyondQL/issues/50)  
 
