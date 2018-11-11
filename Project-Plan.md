@@ -67,16 +67,16 @@ Total 75h
 Total: 113h     
 
 ### Iteration 4 tasks: 
-[#33](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/33) 10h 
-[#27](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/27) 16h
-[#28](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/28) 5h  
-[#29](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/29) 15h
-[#30](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/30) 5h
-[#31](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/31) 2h 
-[#32](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/32) 3h    
-[#12](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/12) 30h    
-[#6](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/6) 8h  
-[#35](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/35) 15h  
-[#9](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/9) 6h  
-[#24](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/9) 12h       
+[#33](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/33) 10h      
+[#27](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/27) 16h      
+[#28](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/28) 5h      
+[#29](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/29) 15h      
+[#30](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/30) 5h     
+[#31](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/31) 2h    
+[#32](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/32) 3h      
+[#12](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/12) 30h       
+[#6](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/6) 8h      
+[#35](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/35) 15h      
+[#9](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/9) 6h     
+[#24](https://github.com/dot-p-ketita/atom-ui-beyondQL/issues/9) 12h         
 Total: 127
