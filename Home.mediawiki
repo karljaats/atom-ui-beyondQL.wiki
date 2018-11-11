@@ -5,6 +5,8 @@ This is the wiki for the Beyond Quantum Language IDE, see [[Beyond in General|he
 
 Language server repo is here: https://github.com/dot-p-ketita/beyond-language-server
 
+Grammar package repo is here: https://github.com/karljaats/language-beyond
+
 [[Client Meeting Notes|Client Meeting Notes]]
 
 [[1st Iteration|1st teration]]
