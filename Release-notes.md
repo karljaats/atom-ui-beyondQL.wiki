@@ -1,7 +1,7 @@
 ## Iteration 3
 ### Features:    
 * Application now uses our language server at https://github.com/karljaats/beyond-language-server instead of the java one. [#46](https://github.com/karljaats/atom-ui-beyondQL/issues/46)  
-* Indentation can now be changed by pressing tab or shift+tab and tab length has been changed to 4 spaces. [#25](https://github.com/karljaats/atom-ui-beyondQL/issues/25)  
+* Indentation can now be changed by pressing tab or shift+tab and tab length has been changed to 4 spaces. [#25]https://github.com/karljaats/atom-ui-beyondQL/issues/25)  
 ### Bug fixes:  
 ### Bugs:    
 
