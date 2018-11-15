@@ -3,6 +3,8 @@ P5 - low priority
 
 Link to [[Use Cases|Use Cases]]
 
+# In scope
+
 ## Language server related requirements
 * **REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way. [UC-5](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-5)
 
@@ -16,8 +18,11 @@ Link to [[Use Cases|Use Cases]]
 * **REQ8** As a user I want the “tab”+”shift” buttons combination to decrease the indentation level by 4 spaces. (P2) [UC-3](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-3)
 * **REQ9** As a user when I insert “:::” at the begging on the line then I want the line to start with “ :::“ instead of 4 spaces. (P2) [UC-4](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-4) 
 * **REQ10** As user I want the software to automatically insert the right number of spaces to match the current identation level. (P2) [UC-12](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-12)
-* **REQ11** As a user I want the software to offer a dropdown menu when I type “.”. (P2) [UC-13](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-13)
 * **REQ12** As a user I want to the application to have codecollapse feature. (P2) [UC-14](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-14)
+
+
+# Out of scope:
+* **REQ11** As a user I want the software to offer a dropdown menu when I type “.”. (P2) [UC-13](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-13)
 * **REQ13** As a user I want to be able to jump to the implementation of class, method or field by pressing CTRL + clicking on it at the same time. (P3) [UC-15](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-15)
 * **REQ14** As a user I want software to provide me an auto-completion functionality. (P3) [UC-16](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-16)
 * **REQ15** As a user I want software to detect mismatches of constexpr-data with fridge-data the same way as type mismatches. (P3) [UC-17](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-17)
@@ -29,7 +34,6 @@ Link to [[Use Cases|Use Cases]]
 * **REQ21** As a user I want to be able to see documentation for a built-in class or method by clicking on it. (P5) [UC-23](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-23)
 * **REQ22** As a user I want software to catch and inform me about obvious syntax errors. (P3) [UC-24](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-24)
 * **REQ23** As a user I want software to check type errors. List of type errors: null pointer, runtime error (P5) [UC-25](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-25)
-
 
 
 
