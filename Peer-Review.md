@@ -15,5 +15,5 @@ Funktsionaalsed nõuded on sõna-sõnalt võetud projekti repost
 
 Rohkem funktsionaalsusi ei olnud võimalik testida, sest see hõlmas backendi ja API-d, millele meil puudus juurdepääs. Küll aga leidsime sellise juhtumi:
 Otsisime “pluus” siis “sunglasses”, kuid logisse tuli “pluus” kaks korda.  
-![](https://drive.google.com/drive/u/0/folders/1eI6gJC5loQ-QiOFpzTTD8kWQIkZnkkxT)
+![](https://lh5.googleusercontent.com/f7XiCV7km4MthIpTJWSbadH39ZEpBVhzir2Tm7dLX7zex0OhJyB9Y6uUQo87JppfiTv-YsGKm-nqTzOJIsxp=w1920-h868-rw)
 
