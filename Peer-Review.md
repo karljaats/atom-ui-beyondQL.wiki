@@ -20,7 +20,7 @@ Otsisime “pluus” siis “sunglasses”, kuid logisse tuli “pluus” kaks k
 ## Response to Peer Review
 Peer Review is [here](https://github.com/timotoots/laastutabloo/wiki/Peer-Review)
 ### Response to code review
-It's a good point that we should make it clear which parts of java code are important for out project. We will write some kind of documentation to others, so it would be easier to understand what parts of code are necessary for Beyond and which parts of code still have unneccesary code snippets regarding to our project.
+It's a good point that we should make it clear which parts of java code are important for our project. We will write some kind of documentation to others, so it would be easier to understand what parts of code are necessary for Beyond and which parts of code still have unneccesary code snippets regarding to our project.
 
 ### Response to installation
 If our client thinks the same way as the reviewers, then we will add short description why each package is necessary and what it does.
@@ -28,4 +28,4 @@ If our client thinks the same way as the reviewers, then we will add short descr
 ### Response to acceptance test
 UC1 really doesn't work because it's related to server and at the moment we've agreed with the client that server is out of our projects scope. 
 Also UC24 & UC25 aren't implemented yet. 
-It seems to be that our release notes are a bit difficult to understand or the team has misunderstood our scope, release notes and issues. So we will overlook those and try to make sure that everyone understands them in a same way.
+It seems to be that our release notes are a bit difficult to understand or the team has misunderstood our scope, release notes and issues. So we will look over of those and try to make sure that everyone understands them in a same way.
