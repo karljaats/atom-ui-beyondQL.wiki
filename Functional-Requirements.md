@@ -14,7 +14,8 @@ Link to [[Use Cases|Use Cases]]
 * **REQ10** As user I want the software to automatically insert the right number of spaces to match the current identation level. (P2) [UC-12](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-12)
 * **REQ12** As a user I want to the application to have codecollapse feature. (P2) [UC-14](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-14)
 * **REQ5** As a user I would like to have the software support the Beyond-package structure. (P1) [UC-8](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-8) [UC-9](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-9)
-
+* **REQ14** As a user I want software to provide me an auto-completion functionality. (P3) [UC-16](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-16)
+* **REQ20** As a user I want to be able to refactor the Beyond code so I can quickly and easily change existing code. (P5) [UC-22](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-22)
 
 # Out of scope:
 ## Language server related requirements
@@ -31,7 +32,6 @@ Link to [[Use Cases|Use Cases]]
 * **REQ17** As a user I want the class name be automatically the same as the file name. (P4) [UC-19](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-19)
 * **REQ18** As a user I want to be able to see list of all the classes where the method is used or implemented by right clicking on the method and selecting find all. (P4) [UC-20](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-20)
 * **REQ19** As a user I want the software to automatically create a new file with a class definiton and an empty constructor.(P5) [UC-21](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-21)
-* **REQ20** As a user I want to be able to refactor the Beyond code so I can quickly and easily change existing code. (P5) [UC-22](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-22)
 * **REQ21** As a user I want to be able to see documentation for a built-in class or method by clicking on it. (P5) [UC-23](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-23)
 * **REQ22** As a user I want software to catch and inform me about obvious syntax errors. (P3) [UC-24](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-24)
 * **REQ23** As a user I want software to check type errors. List of type errors: null pointer, runtime error (P5) [UC-25](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-25)
