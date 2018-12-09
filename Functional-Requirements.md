@@ -21,7 +21,7 @@ Link to [[Use Cases|Use Cases]]
 ## Language server related requirements
 * **REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way. [UC-5](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-5)
 ## IDE Related requirements
-* **REQ24** As a user I want software to provide me a local auto-completion functionality. (P3) [UC-16]
+* **REQ24** As a user I want software to provide me a local auto-completion functionality. (P3) [UC-16](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-16) 
 * **REQ9** As a user when I insert “:::” at the begging on the line then I want the line to start with “ :::“ instead of 4 spaces. (P2) [UC-4](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-4) 
 * **REQ5** As a user I would like to have the software support the Beyond-package structure. (P1) [UC-10](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-10)
 * **REQ2** As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure. (P1) [UC-1](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-1)
