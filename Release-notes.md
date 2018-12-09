@@ -1,3 +1,14 @@
+## Iteration 4
+### Features:    
+* Added the remaining Beyond keywords and structures to the grammar. [#6](https://github.com/karljaats/atom-ui-beyondQL/issues/6)
+* Grammar now colors syntax properly. [#24](https://github.com/karljaats/atom-ui-beyondQL/issues/24)
+* Decided to drop the server development and removed code that dealt with that. [#51](https://github.com/karljaats/atom-ui-beyondQL/issues/51)
+### Bug fixes:  
+* Application doesn't recognize some Beyond keywords. [#50](https://github.com/karljaats/atom-ui-beyondQL/issues/50)
+* The server or package status bar getting stuck on "Starting 100%" is no longer relevant as the server development was dropped. [#49](https://github.com/karljaats/atom-ui-beyondQL/issues/49)
+### Bugs: 
+No known bugs
+
 ## Iteration 3
 ### Features:    
 * Application now uses our language server at https://github.com/karljaats/beyond-language-server instead of the java one. [#46](https://github.com/karljaats/atom-ui-beyondQL/issues/46) 
