@@ -10,4 +10,5 @@
 1. Language analysis and processing will be done through a Language processing server hosted on the user’s computer, in a separate process.   
 1. The project will follow java coding standards according to the Google Java Style Guide: https://google.github.io/styleguide/javaguide.html
 1. Scrolling up or down in a 500 line file should not take more than 1 second.
+1. Searching from file that has 100 000 lines won't make the IDE crash or noticeably slower compared to searching from file that has 500 lines, this means that it won't take more than 1 second.
 
