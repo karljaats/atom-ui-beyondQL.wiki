@@ -15,6 +15,7 @@ Link to [[Use Cases|Use Cases]]
 * **REQ10** As user I want the software to automatically insert the right number of spaces to match the current identation level. (P2) [UC-12](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-12)
 * **REQ12** As a user I want to the application to have codecollapse feature. (P2) [UC-14](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-14)
 * **REQ14** As a user I want software to provide me a local auto-completion functionality. (P3) [UC-26](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-26)
+* **REQ20** As a user I want to be able to refactor the Beyond code so I can quickly and easily change existing code. (P5) [UC-22](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-22)
 
 
 # Out of scope:
@@ -37,7 +38,6 @@ Link to [[Use Cases|Use Cases]]
 * **REQ19** As a user I want the software to automatically create a new file with a class definiton and an empty constructor.(P5) [UC-21](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-21)
 * **REQ21** As a user I want to be able to see documentation for a built-in class or method by clicking on it. (P5) [UC-23](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-23)
 * **REQ23** As a user I want software to check type errors. List of type errors: null pointer, runtime error (P5) [UC-25](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-25)
-* **REQ20** As a user I want to be able to refactor the Beyond code so I can quickly and easily change existing code. (P5) [UC-22](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-22)
 
 
 
