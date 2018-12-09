@@ -18,8 +18,8 @@
 
 | Person nr.  | Notes |
 | ------------- | ------------- |
-| 1 |  |
-| 2 |  |
-| 3 |  |
-| 4 |  |
-| 5 |  |
+| 1 | Everything was understandable. |
+| 2 | Didn't know that have to save file with .beyond extension, maybe state it somewhere in the ReadME. |
+| 3 | Everything was understandable. |
+| 4 | Everything was understandable. |
+| 5 | Opening beyond file was confusing, because I didn't know that in order to get the grammar syntax I have to save it with .beyond extension |
