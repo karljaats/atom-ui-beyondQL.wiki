@@ -10,7 +10,7 @@
 ### Usability testing
 1. Go to https://github.com/karljaats/atom-ui-beyondQL
 1. Look at ReadMe and try to install the application
-1. After installation open atom and try to open a Beyond file
+1. After installation open atom and try to open a Beyond file in the IDE
 1. Delete the file in the IDE
 1. Make a new Beyond file
 1. Code in Beyond
@@ -18,8 +18,8 @@
 
 | Person nr.  | Notes |
 | ------------- | ------------- |
-| 1 | Everything was understandable. |
-| 2 | Didn't know that have to save file with .beyond extension, maybe state it somewhere in the ReadME. |
+| 1 | In the ReadMe file should be a link from where I could install Atom itself. |
+| 2 | There should be a bit more details how to install the Atom package. Didn't know that have to save file with .beyond extension, maybe state it somewhere in the ReadME. |
 | 3 | Everything was understandable. |
-| 4 | Everything was understandable. |
-| 5 | Opening beyond file was confusing, because I didn't know that in order to get the grammar syntax I have to save it with .beyond extension |
+| 4 | There should be a bit more details how to install the Atom package. |
+| 5 | Creating beyond file was confusing, because I didn't know that in order to get the grammar syntax I have to save it with .beyond extension |
