@@ -6,6 +6,11 @@
 | On vaja lahendada suhtlus eventidega, soovituste saamisega, logidega. Peab kinni püüdma eventid, mida kasutaja veebilehel teeb - kasutaja läheb toote lehele (payload toote info, kasutaja id, veebipood), kasutaja on lisanud toote lehel toote ostukorvi, kasutaja on sooritanud ostu, kasutaja teeb päringu (toote otsimine mingite märksõnade abil, (selle põhjal tahetakse edaspidi soovitusi teha)). Need sündmused peaksid jõudma API endpointidesse. | NOK - Toote otsimine, toote lisamine ostukorvi nii sisselogitud kasutajana kui ka külaliskasutajana on näha logi failis. Ostu sooritamisest, aga ei jäänud märget logisse. API endpointidele ligipääs puudub. 
 
 ## Non-Functional Testing
+| Non-functional Requirement  | Result |
+| ------------- | ------------- |
+| Scrolling up or down in a 500 line file should not take more than 1 second. | OK |
+| The Atom plugin for the quantum programming language Beyond will have AGPL licence and it will be based on Atom Java package   | OK |
+| The software installation after Atom is installed will simply mean finding the package in the package manager and clicking install. | OK |
 
 ### Usability testing
 1. Go to https://github.com/karljaats/atom-ui-beyondQL
@@ -23,3 +28,6 @@
 | 3 | Everything was understandable. |
 | 4 | There should be a bit more details how to install the Atom package. |
 | 5 | Creating beyond file was confusing, because I didn't know that in order to get the grammar syntax I have to save it with .beyond extension |
+
+_PS! Couldn't find a way how to do performance testing._
+
