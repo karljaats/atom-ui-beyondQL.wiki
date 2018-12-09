@@ -7,6 +7,15 @@
 
 ## Non-Functional Testing
 
+### Usability testing
+1. Go to https://github.com/karljaats/atom-ui-beyondQL
+1. Look at ReadMe and try to install the application
+1. After installation open atom and try to open a Beyond file
+1. Delete the file in the IDE
+1. Make a new Beyond file
+1. Code in Beyond
+1. Rename the file
+
 | Funktsionaalsed nõuded  | Tulemus |
 | ------------- | ------------- |
 | Adapter peaks suutma kuvada sisestatud veebilehel ettenähtud kohta soovituste plokki (mingi <div> täis soovitusi). Kuvatud peavad saama vähemalt toote pilt, nimi ja väärtus. Tootel klikkamine peaks viima toote leheni. | OK -  Olemas on soovituste plokk ning seal on näidatud toote pilt, nimi ja hind. Tootel klikkimine viib toote leheni |
