@@ -15,7 +15,7 @@ Link to [[Use Cases|Use Cases]]
 * **REQ12** As a user I want to the application to have codecollapse feature. (P2) [UC-14](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-14)
 * **REQ5** As a user I would like to have the software support the Beyond-package structure. (P1) [UC-8](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-8) [UC-9](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-9)
 * **REQ14** As a user I want software to provide me a local auto-completion functionality. (P3) [UC-26](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-26)
-* **REQ20** As a user I want to be able to refactor the Beyond code so I can quickly and easily change existing code. (P5) [UC-22](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-22)
+
 
 # Out of scope:
 ## Language server related requirements
@@ -36,6 +36,7 @@ Link to [[Use Cases|Use Cases]]
 * **REQ21** As a user I want to be able to see documentation for a built-in class or method by clicking on it. (P5) [UC-23](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-23)
 * **REQ22** As a user I want software to catch and inform me about obvious syntax errors. (P3) [UC-24](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-24)
 * **REQ23** As a user I want software to check type errors. List of type errors: null pointer, runtime error (P5) [UC-25](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-25)
+* **REQ20** As a user I want to be able to refactor the Beyond code so I can quickly and easily change existing code. (P5) [UC-22](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-22)
 
 
 
