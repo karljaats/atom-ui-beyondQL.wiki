@@ -11,6 +11,8 @@
 | Scrolling up or down in a 500 line file should not take more than 1 second. | OK |
 | The Atom plugin for the quantum programming language Beyond will have AGPL licence and it will be based on Atom Java package   | OK |
 | The software installation after Atom is installed will simply mean finding the package in the package manager and clicking install. | OK |
+| Searching from file that has 100 000 lines won't make the IDE crash or noticeably slower compared to searching from file that has 500 lines, this means that it won't take more than 1 second. | OK |
+
 
 ### Usability testing
 1. Go to https://github.com/karljaats/atom-ui-beyondQL
@@ -29,5 +31,4 @@
 | 4 | There should be a bit more details how to install the Atom package. |
 | 5 | Creating beyond file was confusing, because I didn't know that in order to get the grammar syntax I have to save it with .beyond extension |
 
-_PS! Couldn't find a way how to do performance testing._
 
