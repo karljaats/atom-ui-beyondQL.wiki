@@ -9,5 +9,5 @@
 1. The Beyond Language Server will be hosted on a separate repository under the Eclipse Public License 2.0 and written in java and it will be based on The Eclipse JDT Language Server https://github.com/eclipse/eclipse.jdt.ls. 
 1. Language analysis and processing will be done through a Language processing server hosted on the user’s computer, in a separate process.   
 1. The project will follow java coding standards according to the Google Java Style Guide: https://google.github.io/styleguide/javaguide.html
-1. Scrolling up or down in a 500 line file should not take more thna 1 second.
+1. Scrolling up or down in a 500 line file should not take more than 1 second.
 
