@@ -14,13 +14,14 @@ Link to [[Use Cases|Use Cases]]
 * **REQ10** As user I want the software to automatically insert the right number of spaces to match the current identation level. (P2) [UC-12](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-12)
 * **REQ12** As a user I want to the application to have codecollapse feature. (P2) [UC-14](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-14)
 * **REQ5** As a user I would like to have the software support the Beyond-package structure. (P1) [UC-8](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-8) [UC-9](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-9)
-* **REQ14** As a user I want software to provide me an auto-completion functionality. (P3) [UC-16](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-16)
+* **REQ14** As a user I want software to provide me a local auto-completion functionality. (P3) [UC-26](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-26)
 * **REQ20** As a user I want to be able to refactor the Beyond code so I can quickly and easily change existing code. (P5) [UC-22](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-22)
 
 # Out of scope:
 ## Language server related requirements
 * **REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way. [UC-5](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-5)
 ## IDE Related requirements
+**REQ14** As a user I want software to provide me a local auto-completion functionality. (P3) [UC-16]
 * **REQ9** As a user when I insert “:::” at the begging on the line then I want the line to start with “ :::“ instead of 4 spaces. (P2) [UC-4](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-4) 
 * **REQ5** As a user I would like to have the software support the Beyond-package structure. (P1) [UC-10](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-10)
 * **REQ2** As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure. (P1) [UC-1](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-1)
