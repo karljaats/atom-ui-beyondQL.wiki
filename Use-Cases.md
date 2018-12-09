@@ -271,23 +271,21 @@
 
 **Preconditions:**
 * User has opened a Beyond file in the IDE
-* The file contains all the different predefined strings: reserved words, identifiers, numerical constants, string constants, field names, variables, classes, methods, quantum keywords.
+* The file contains all the different predefined keywords: keywords special to Beyond, keywords that exist in Java and Beyond.
 
 **Postconditions:** 
 * All the predefined strings have different colouring
 
 **Main scenario:**
 * User opens a Beyond file in the IDE with all the different predefined strings
-* Reserved words are orange
-* Identifiers are red
-* Numerical constants are green
-* String constants are light green
-* Field names are pink
-* Variables are yellow
-* Classes are purple
-* Methods are blue
-* Quantum keywords are  light blue
-* Other words are white
+* keyword 'class' and access/resdiction modifiers(public, private, protected, final etc), return keyword are purple
+* 'if', 'else', cycle keywords are purple
+* class name and types are dark orange
+* method name is blue
+* variable name is bright orange
+* string is green
+* numerical value is brown
+* other text is black
 
 **Alternative scenario:**
 * User opens a Beyond file in the IDE with all the different predefined strings
