@@ -13,6 +13,7 @@ Link to [[Use Cases|Use Cases]]
 * **REQ8** As a user I want the “tab”+”shift” buttons combination to decrease the indentation level by 4 spaces. (P2) [UC-3](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-3)
 * **REQ10** As user I want the software to automatically insert the right number of spaces to match the current identation level. (P2) [UC-12](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-12)
 * **REQ12** As a user I want to the application to have codecollapse feature. (P2) [UC-14](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-14)
+* **REQ5** As a user I would like to have the software support the Beyond-package structure. (P1) [UC-8](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-8) [UC-9](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-9)
 
 
 # Out of scope:
@@ -20,7 +21,7 @@ Link to [[Use Cases|Use Cases]]
 * **REQ1** As a user i want to be able to use advanced functionalities provided by the language server in a transparent way. [UC-5](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-5)
 ## IDE Related requirements
 * **REQ9** As a user when I insert “:::” at the begging on the line then I want the line to start with “ :::“ instead of 4 spaces. (P2) [UC-4](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-4) 
-* **REQ5** As a user I would like to have the software support the Beyond-package structure. (P1) [UC-8](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-8) [UC-9](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-9) [UC-10](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-10)
+* **REQ5** As a user I would like to have the software support the Beyond-package structure. (P1) [UC-10](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-10)
 * **REQ2** As a user I want the software to generate an error-message if the folder-structure doesn’t match the package structure. (P1) [UC-1](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-1)
 * **REQ11** As a user I want the software to offer a dropdown menu when I type “.”. (P2) [UC-13](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-13)
 * **REQ13** As a user I want to be able to jump to the implementation of class, method or field by pressing CTRL + clicking on it at the same time. (P3) [UC-15](https://github.com/dojt/atom-ui-beyondQL/wiki/Use-Cases#uc-15)
