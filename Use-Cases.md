@@ -388,7 +388,7 @@
 
 
 ## UC-16
-**Related requirements:** REQ14
+**Related requirements:** REQ24
 
 **Initiating Actor:** User
 
@@ -629,3 +629,27 @@
 **Alternative scenario:**
 * User does a type error in the .beyond file
 * Application doesn't detect that a type error has been made.
+
+## UC-26
+**Related requirements:** REQ14
+
+**Initiating Actor:** User
+
+**Actor’s goal:** Typing a beginning of a word will give me suggestions about already used word in the file
+
+**Preconditions:** 
+* User has the .beyond file open in the IDE.
+* User starts typing.
+* Postconditions: Software suggests different possibilities to end the word.
+
+**Main scenario:**
+* User starts typing a beginning of a word.
+* Software suggests a list of multiple ways to end the word. (In the list there are: wirds that have been used in the file)
+* User selects from the drop down menu which word he ment to write. 
+* Word is completed by auto-completion.
+
+**Alternative scenario:**
+* User starts typing a beginning of a word.
+* Software suggests multiple ways to end the word.
+* User doesn’t find desired method, class, variable or reserved word he wanted to type. 
+* User types the whole word by himself. 
