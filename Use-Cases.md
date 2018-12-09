@@ -548,9 +548,11 @@
 * Code is refactored quickly and nothing is missed
 
 **Main scenario:**
-* User click refactor button
-* User types old variable (or method etc) name
-* User types what it has to be replaced by
+* User clicks on "Find" on the toolbar
+* User selects "Find in project"
+* In "Find in project" field user types old variable (or method etc) name
+* User clicks "Find all" button
+* User types what it has to be replaced by into the "Replace all" field
 * Old variable (etc) name is replaced by new one at all of the places
 
 **Alternative scenario:**
