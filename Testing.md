@@ -11,7 +11,7 @@
 | Application has codecollapse feature |  1. Open the IDE 2. Open Beyond file in the IDE 3. Codecollapse a class 4. Replaps the class again 4. Codecollapse a method and relaps it 5. Codecollapse an if statement and relaps it 6. Codecollapse a cycle and relapse it | OK |
 | The software supports the Beyond-package structure |  1. Open the IDE 2. Open Beyond file in the IDE 3. Look at the left sidebar 4. Delete the package | OK |
 | Software provides an local auto-completion functionality | 1. Open the IDE 2. Open Beyond file in the IDE with some code 3. Start typing some word what already exists in the file | OK |
-
+| User is able to refactor the Beyond code so I can quickly and easily change existing code | 1. Open the IDE 2. Open some package with beyond files in the IDE 3. Click Find -> Find in project 4. Type what you want to change to the "Find in project" field and click "Find all" 5. Type what you want to replace to the "Replace in project" field and click "Replace all or click Find->Replace next or click Find->Find next | OK |
 
 ## Non-Functional Testing
 | Non-functional Requirement  | Result |
