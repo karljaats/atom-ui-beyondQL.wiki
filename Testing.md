@@ -16,7 +16,7 @@
 1. Code in Beyond
 1. Rename the file
 
-| Person nr.  | Result |
+| Person nr.  | Notes |
 | ------------- | ------------- |
 | 1 |  |
 | 2 |  |
