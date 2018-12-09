@@ -164,7 +164,7 @@
 * User has file with extension “.beyond”.
 * User has another text editor. 
 * User has file open in IDE.
-* User has file open in text editor. 
+* User has file open in text editor(Notepad, Notepad++, VisualStudio, WordPad, Microsoft Word) 
 
 **Postconditions:** 
 * User sees identical content in IDE and in text editor.
