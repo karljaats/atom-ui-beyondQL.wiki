@@ -26,6 +26,6 @@ It's a good point that we should make it clear which parts of java code are impo
 If our client thinks the same way as the reviewers, then we will add short description why each package is necessary and what it does.
 
 ### Response to acceptance test
-UC1 really doesn't work because it's related to server and at the moment we've agreed with the client that server is out of our projects scope. 
-Also UC24 & UC25 aren't implemented yet. 
+UC1 really doesn't work because it's related to server and at the moment we've agreed with the client that server is out of our projects scope.  
+Also UC24 & UC25 aren't implemented yet.  
 It seems to be that our release notes are a bit difficult to understand or the team has misunderstood our scope, release notes and issues. So we will look over of those and try to make sure that everyone understands them in a same way.
