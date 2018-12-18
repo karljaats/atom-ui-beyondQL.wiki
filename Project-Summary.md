@@ -1,0 +1,1 @@
+Example: https://github.com/germohn/tarkvaraprojekt/wiki/Project-summary
